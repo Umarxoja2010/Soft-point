@@ -124,10 +124,13 @@ height: 74px;
     height: 9px;
     border-radius: 5px;
 }
-.pricing_input::-ms-thumb {
-    width: 50px;
-    height: 50px;
+.pricing_input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    background: aqua;   /* doira rangi */
+    width: 18px;
+    height: 18px;
     border-radius: 50%;
-    background: aqua;
-  }
+    cursor: pointer;
+    margin-top: -5px;  /* track bilan to‘g‘rilash */
+}
 
