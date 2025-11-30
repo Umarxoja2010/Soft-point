@@ -1,23 +1,26 @@
-import logo from './logo.svg';
 import './App.css';
+import Complate from './Components/Complate';
+import Discover from './Components/Discover';
+import Footer from './Components/Footer';
+import Headerr from './Components/Headerr';
+import Hero from './Components/Hero';
+import Pricing from './Components/Pricing';
+import Relklama from './Components/Relklama';
+import Serving from './Components/Serving';
+import Softwere from './Components/Softwere';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+<Headerr/>
+<Hero/>
+<Relklama/>
+<Complate/>
+<Discover/>
+<Serving/>
+<Softwere/>
+<Pricing/>
+<Footer/>
     </div>
   );
 }

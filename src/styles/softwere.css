@@ -1,0 +1,56 @@
+.softwere_wrapper{
+    display: flex;
+    align-items: center;
+}
+.softwere_left h2{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 45px;
+color: var(--black);
+margin-bottom: 20px;
+width: 380px;
+}
+.softwere_left p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-height: 160%;
+color: var(--black);
+opacity: 0.7;
+width: 480px;
+
+}
+.softwere_left button{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 160%;
+    color: #fff;
+    background: #f44545;
+    border: none;
+    border-radius: 6px;
+    padding: 15px 33px;
+    width: 216px;
+    height: 62px;
+    margin-top: 30px;
+    cursor:  pointer;
+transition: 300ms;
+border: 2px solid #f44545;
+}
+.softwere_left button:hover{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 160%;
+    color: #f44545;
+    opacity: 0.9;
+    border-radius: 6px;
+    width: 216px;
+    height: 62px;
+    margin-top: 30px;
+    background: white;
+    cursor: pointer;
+}
+.softwere_right img{
+    width: 100%;
+}

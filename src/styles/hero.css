@@ -1,0 +1,83 @@
+.hero_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero_left h2{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 54px;
+color: var(--black);
+width: 487px;
+
+}
+.hero_h2_span{
+    background: linear-gradient(154deg, #3effc0 0%, #18ca90 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.hero_left p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 21px;
+line-height: 160%;
+color: var(--black); 
+opacity: 0.7;
+margin-top: 25px;
+margin-bottom: 30px;
+width: 509px;
+}
+.hero_right img{
+    width: 116%;
+}
+.hero_input{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+margin-bottom: 35px;
+width: 472px;
+}
+.hero_input input{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+color: var(--black);
+opacity: 0.5;
+background: #fff;
+border-radius: 6px;
+width: 352px;
+height: 65px;
+border: none;
+padding: 10px;
+}
+.hero_input button{
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 21px;
+    color: #fff;
+    border-radius: 6px;
+width: 120px;
+height: 53px;
+background: #f44545;
+border: none;
+cursor: pointer;
+transition: 300ms;
+border: 2px solid #f44545;
+}
+.hero_input button:hover{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 21px;
+color: #f44545;
+border-radius: 6px;
+width: 120px;
+height: 53px;
+background: white;
+cursor: pointer;
+}
+.hero_play{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}

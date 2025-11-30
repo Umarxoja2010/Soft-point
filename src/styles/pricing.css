@@ -1,0 +1,133 @@
+.pricing h1{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 45px;
+color: var(--black);
+margin-bottom: 20px;
+text-align: center;
+}
+.pricing h4{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 170%;
+    text-align: center;
+    color: var(--black);
+    width: 754px;
+    display: block;
+    margin: 0 auto;
+}
+.pricing_span{
+    margin-top: 37px;
+    margin-bottom: 17px;
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 80%;
+color: #4e5951;
+display: block;
+text-align: center;
+}
+.pricing_wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pricing_card{
+    border: 1px solid rgba(0, 0, 0, 0.1);
+border-radius: 15px;
+width: 361px;
+height: 604px;
+background: #fff;
+padding: 35px;
+}
+.pricing_card:hover{
+transform: scale(1.01);
+
+}
+.pricing_card span{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 170%;
+text-align: center;
+color: var(--black);
+opacity: 0.5;
+width: 100%;
+display: block;
+margin: 0 auto 35px; 
+}
+.pricing_card h2{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 43px;
+line-height: 100%;
+text-align: center;
+color: var(--black);
+margin-bottom: 60px;
+}
+.pricing_card_wrapper{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.pricing_card_wrapper_center{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+line-height: 160%;
+color: var(--black);
+opacity: 0.7;
+}
+.pricing_card button:hover{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-height: 170%;
+text-align: center;
+color: #f44545;
+opacity: 0.9;
+border: 2px solid #f44545;
+border-radius: 6px;
+width: 239px;
+height: 60px;
+margin-top: 64px;
+background: white;
+cursor: pointer;
+transition: 300ms;
+
+}
+.pricing_card button{
+    margin-top: 64px;
+    border-radius: 6px;
+    width: 239px;
+    height: 60px;
+    background: #f55454;
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 20px;
+line-height: 170%;
+text-align: center;
+color: #fff;
+opacity: 0.9;
+border: none;
+}
+
+.pricing_input{
+    width: 1146px;
+height: 74px;
+}
+.pricing_input[type="range"]::-webkit-slider-runnable-track {
+    background: aqua;   
+    height: 9px;
+    border-radius: 5px;
+}
+.pricing_input::-ms-thumb {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: aqua;
+  }
+
